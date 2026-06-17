@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Global Device Comparison Matrix</title>
+		<script src="https://cdn.tailwindcss.com"></script>
+		<style>
+			/* Premium row markers for layout mismatches */
+			.spec-row {
+				position: relative;
+				transition: all 0.2s ease;
+			}
+			.row-mismatch::before {
+				content: '';
+				position: absolute;
+				left: -12px;
+				top: 30%;
+				bottom: 30%;
+				width: 3px;
+				border-radius: 4px;
+				background-color: #f59e0b; /* Soft Amber variance tracker */
+			}
+		</style>
+	</head>
+	<body class="bg-slate-50 font-sans antialiased min-h-screen text-slate-800">
+		<div class="max-w-5xl mx-auto px-6 py-12">
+			<nav class="mb-6 flex flex-wrap justify-between items-center gap-4">
+				<a
+					href="#"
+					class="text-xs font-semibold text-slate-400 uppercase tracking-widest hover:text-slate-900 transition-colors"
+				>
+					← Back to Smartphones
+				</a>
+
+				<div
+					class="flex items-center space-x-1 bg-white p-1 rounded-lg border border-slate-200 shadow-sm text-xs font-medium"
+				>
+					<button
+						class="px-3 py-1.5 rounded-md bg-slate-950 text-white transition-all"
+					>
+						English
+					</button>
+					<button
+						class="px-3 py-1.5 rounded-md text-slate-600 hover:text-slate-900 transition-all"
+					>
+						Русский
+					</button>
+					<button
+						class="px-3 py-1.5 rounded-md text-slate-600 hover:text-slate-900 transition-all"
+					>
+						O'zbekcha
+					</button>
+				</div>
+			</nav>
+
+			<header class="mb-10">
+				<h1
+					class="text-3xl font-light tracking-tight text-slate-900 sm:text-4xl"
+				>
+					Compare <span class="font-normal text-indigo-600">Models.</span>
+				</h1>
+				<p class="mt-2 text-sm text-slate-500">
+					Find the device that fits your workflow perfectly. Indicators
+					highlight spec variations.
+				</p>
+			</header>
+
+			<div
+				class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200/60"
+			>
+				<div
+					class="grid grid-cols-4 gap-6 pb-8 border-b border-slate-100 items-end"
+				>
+					<div class="pb-2">
+						<span
+							class="inline-flex items-center gap-1.5 px-2 py-1 rounded-md bg-amber-50 text-[11px] font-medium text-amber-700 border border-amber-200/60"
+						>
+							<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+							Variance Found
+						</span>
+					</div>
+
+					<div class="relative">
+						<span
+							class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block"
+							>AeroTech</span
+						>
+						<h2 class="text-lg font-medium text-slate-900 mt-0.5">
+							Titan 15 Pro
+						</h2>
+						<p class="text-sm font-semibold text-slate-900 mt-1">$1,099</p>
+					</div>
+
+					<div class="relative">
+						<span
+							class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block"
+							>Nebula</span
+						>
+						<h2 class="text-lg font-medium text-slate-900 mt-0.5">
+							Quantum X1
+						</h2>
+						<p class="text-sm font-semibold text-slate-900 mt-1">$1,199</p>
+					</div>
+
+					<div class="relative">
+						<span
+							class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block"
+							>Horizon</span
+						>
+						<h2 class="text-lg font-medium text-slate-900 mt-0.5">
+							Nexus 8 Eco
+						</h2>
+						<p class="text-sm font-semibold text-slate-900 mt-1">$499</p>
+					</div>
+				</div>
+
+				<div class="divide-y divide-slate-100/70">
+					<div
+						class="grid grid-cols-4 gap-6 py-6 spec-row row-mismatch items-baseline hover:bg-slate-50/50 -mx-4 px-4 rounded-xl transition-colors"
+					>
+						<div
+							class="text-xs font-semibold text-slate-400 uppercase tracking-wider"
+						>
+							Retail Price
+						</div>
+						<div class="text-sm text-slate-600">$1,099.00</div>
+						<div class="text-sm text-slate-600">$1,199.00</div>
+						<div class="text-sm font-medium text-slate-900">
+							<span>$499.00</span>
+							<span
+								class="block text-[10px] text-emerald-600 font-medium mt-0.5"
+								>Best Value</span
+							>
+						</div>
+					</div>
+
+					<div
+						class="grid grid-cols-4 gap-6 py-6 spec-row row-mismatch items-baseline hover:bg-slate-50/50 -mx-4 px-4 rounded-xl transition-colors"
+					>
+						<div
+							class="text-xs font-semibold text-slate-400 uppercase tracking-wider"
+						>
+							Display Size
+						</div>
+						<div class="text-sm text-slate-700">6.7" OLED</div>
+						<div class="text-sm text-slate-700">6.8" Dynamic AMOLED</div>
+						<div class="text-sm text-slate-700">6.1" IPS LCD</div>
+					</div>
+
+					<div
+						class="grid grid-cols-4 gap-6 py-6 spec-row row-mismatch items-baseline hover:bg-slate-50/50 -mx-4 px-4 rounded-xl transition-colors"
+					>
+						<div
+							class="text-xs font-semibold text-slate-400 uppercase tracking-wider"
+						>
+							Battery
+						</div>
+						<div class="text-sm text-slate-600">4,452 mAh</div>
+						<div class="text-sm font-medium text-slate-900">
+							<span>5,000 mAh</span>
+							<span class="block text-[10px] text-indigo-600 font-medium mt-0.5"
+								>Highest</span
+							>
+						</div>
+						<div class="text-sm text-slate-600">4,410 mAh</div>
+					</div>
+
+					<div
+						class="grid grid-cols-4 gap-6 py-6 spec-row row-mismatch items-baseline hover:bg-slate-50/50 -mx-4 px-4 rounded-xl transition-colors"
+					>
+						<div
+							class="text-xs font-semibold text-slate-400 uppercase tracking-wider"
+						>
+							Base Storage
+						</div>
+						<div class="text-sm font-medium text-slate-900">
+							<span>256 GB NVMe</span>
+							<span class="block text-[10px] text-indigo-600 font-medium mt-0.5"
+								>Max Base</span
+							>
+						</div>
+						<div class="text-sm font-medium text-slate-900">
+							<span>256 GB UFS 4.0</span>
+							<span class="block text-[10px] text-indigo-600 font-medium mt-0.5"
+								>Max Base</span
+							>
+						</div>
+						<div class="text-sm text-slate-600">128 GB</div>
+					</div>
+
+					<div
+						class="grid grid-cols-4 gap-6 py-6 spec-row row-mismatch items-baseline hover:bg-slate-50/50 -mx-4 px-4 rounded-xl transition-colors"
+					>
+						<div
+							class="text-xs font-semibold text-slate-400 uppercase tracking-wider"
+						>
+							Camera
+						</div>
+						<div class="text-sm text-slate-600">48 MP Triple-Lens</div>
+						<div class="text-sm font-medium text-slate-900">
+							<span>200 MP Quad-Lens</span>
+							<span class="block text-[10px] text-indigo-600 font-medium mt-0.5"
+								>Highest Resolution</span
+							>
+						</div>
+						<div class="text-sm text-slate-600">50 MP Dual-Lens</div>
+					</div>
+
+					<div
+						class="grid grid-cols-4 gap-6 py-6 spec-row row-mismatch items-baseline hover:bg-slate-50/50 -mx-4 px-4 rounded-xl transition-colors"
+					>
+						<div
+							class="text-xs font-semibold text-slate-400 uppercase tracking-wider"
+						>
+							3.5mm Audio Port
+						</div>
+						<div class="text-sm text-slate-400">No</div>
+						<div class="text-sm text-slate-400">No</div>
+						<div class="text-sm font-medium text-slate-900">
+							<span>Yes</span>
+							<span
+								class="block text-[10px] text-emerald-600 font-medium mt-0.5"
+								>Port Included</span
+							>
+						</div>
+					</div>
+
+					<div
+						class="grid grid-cols-4 gap-6 py-6 spec-row row-mismatch items-baseline hover:bg-slate-50/50 -mx-4 px-4 rounded-xl transition-colors"
+					>
+						<div
+							class="text-xs font-semibold text-slate-400 uppercase tracking-wider"
+						>
+							Refresh Rate
+						</div>
+						<div class="text-sm font-medium text-slate-900">
+							120 Hz ProMotion
+						</div>
+						<div class="text-sm font-medium text-slate-900">120 Hz LTPO</div>
+						<div class="text-sm text-slate-600">90 Hz Smooth Display</div>
+					</div>
+
+					<div
+						class="grid grid-cols-4 gap-6 py-6 spec-row row-mismatch items-baseline hover:bg-slate-50/50 -mx-4 px-4 rounded-xl transition-colors"
+					>
+						<div
+							class="text-xs font-semibold text-slate-400 uppercase tracking-wider"
+						>
+							In the Box
+						</div>
+						<div class="text-xs text-slate-500 leading-relaxed">
+							USB-C Cable, Documentation
+						</div>
+						<div class="text-xs text-slate-500 leading-relaxed">
+							USB-C Cable, Stylus S-Pen, Documentation
+						</div>
+						<div class="text-xs font-medium text-slate-900 leading-relaxed">
+							<div>USB-C Cable, 20W Power Brick, Clear Case</div>
+							<span class="block text-[10px] text-emerald-600 font-medium mt-1"
+								>Most Comprehensive</span
+							>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,46 @@
+{
+	"home": {
+		"title": "Welcome to Our App",
+		"description": "This is a multi-language application built with React Router and i18next",
+		"getStarted": "Get Started"
+	},
+	"about": {
+		"title": "About Us",
+		"description": "Learn more about our application"
+	},
+	"navigation": {
+		"home": "Home",
+		"about": "About",
+		"language": "Language"
+	},
+	"backLink": "← Back to Smartphones",
+	"mainTitle": "Compare Models",
+	"subtitle": "Find the device that fits your workflow perfectly.",
+	"varianceFlag": "Variance Found",
+	"specHeading": "Technical Matrix",
+	"chargingLabel": "Fast Charging",
+	"sensorsLabel": "Rear Optic Sensors",
+	"panelLabel": "Panel Engineering",
+	"labelPrice": "Retail Price",
+	"labelScreen": "Display Size",
+	"labelBattery": "Battery",
+	"labelStorage": "Base Storage",
+	"labelCamera": "Camera",
+	"labelJack": "3.5mm Audio Port",
+	"labelRefresh": "Refresh Rate",
+	"labelBox": "In the Box",
+	"badgeValue": "Best Value",
+	"badgeHighest": "Highest",
+	"badgeMaxBase": "Max Base",
+	"badgeHighestRes": "Highest Resolution",
+	"badgeIncluded": "Included",
+	"badgeSmoothest": "Smoothest",
+	"badgeComplete": "Most Comprehensive",
+	"category": "Smartphones",
+	"title": "Next-gen Performance.",
+	"description": "Explore devices optimized for your daily workflows, speed metrics, and professional mobile creative tasks.",
+	"flagship": "Flagship",
+	"clear": "Clear all",
+	"compare": "Compare devices",
+	"filled": "$ of 3 slots filled"
+}
